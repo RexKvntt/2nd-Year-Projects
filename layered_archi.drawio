@@ -1,47 +1,74 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="3AGeE_6VZYctoWkeIbcP">
-    <mxGraphModel dx="497" dy="270" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="2100" math="0" shadow="0">
+    <mxGraphModel dx="1246" dy="677" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="2100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="Dk2qEPaqJT89kMj1A1fj-5" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=30;align=left;" value="&amp;nbsp; &amp;nbsp;Presentation Layer (views/, assets/)" vertex="1">
+        <mxCell id="Dk2qEPaqJT89kMj1A1fj-5" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=30;align=left;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&amp;nbsp; &amp;nbsp;Presentation Layer (views/, assets/)" vertex="1">
           <mxGeometry height="110" width="720" x="480" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="Dk2qEPaqJT89kMj1A1fj-6" parent="Dk2qEPaqJT89kMj1A1fj-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="Landing, Login, Register" vertex="1">
+        <mxCell id="Dk2qEPaqJT89kMj1A1fj-6" parent="Dk2qEPaqJT89kMj1A1fj-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="Landing, Login, Register" vertex="1">
           <mxGeometry height="60" width="160" x="10" y="39" as="geometry" />
         </mxCell>
-        <mxCell id="Dk2qEPaqJT89kMj1A1fj-7" parent="Dk2qEPaqJT89kMj1A1fj-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="Dashboard, Transactions" vertex="1">
+        <mxCell id="Dk2qEPaqJT89kMj1A1fj-7" parent="Dk2qEPaqJT89kMj1A1fj-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="Dashboard, Transactions" vertex="1">
           <mxGeometry height="60" width="160" x="180" y="39" as="geometry" />
         </mxCell>
-        <mxCell id="Dk2qEPaqJT89kMj1A1fj-8" parent="Dk2qEPaqJT89kMj1A1fj-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="&lt;div&gt;Budgets, Savings,&lt;/div&gt;&lt;div&gt;Calendar, Settings,&amp;nbsp;&lt;/div&gt;" vertex="1">
+        <mxCell id="Dk2qEPaqJT89kMj1A1fj-8" parent="Dk2qEPaqJT89kMj1A1fj-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;div&gt;Budgets, Savings,&lt;/div&gt;&lt;div&gt;Calendar, Settings,&amp;nbsp;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="160" x="380" y="39" as="geometry" />
         </mxCell>
-        <mxCell id="dk6E0IyMMAWZqmXKbE9e-1" parent="Dk2qEPaqJT89kMj1A1fj-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Development tools PHP 8.1+, PostgreSQL 18, Apache, Bootstrap, JavaScript&lt;/font&gt;" vertex="1">
+        <mxCell id="dk6E0IyMMAWZqmXKbE9e-1" parent="Dk2qEPaqJT89kMj1A1fj-5" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Development tools PHP 8.1+, PostgreSQL 18, Apache, Bootstrap, JavaScript&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="160" x="550" y="39" as="geometry" />
         </mxCell>
-        <mxCell id="dk6E0IyMMAWZqmXKbE9e-3" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=30;align=left;" value="&amp;nbsp; &amp;nbsp;Application Layer (models/, app/)" vertex="1">
+        <mxCell id="dk6E0IyMMAWZqmXKbE9e-3" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=30;align=left;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="&amp;nbsp; &amp;nbsp;Application Layer (models/, app/)" vertex="1">
           <mxGeometry height="110" width="720" x="480" y="300" as="geometry" />
         </mxCell>
-        <mxCell id="dk6E0IyMMAWZqmXKbE9e-4" parent="dk6E0IyMMAWZqmXKbE9e-3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Models: auth, transaction, budget, savings, calendar, account, currency, dashboard, recurring&lt;/font&gt;" vertex="1">
+        <mxCell id="dk6E0IyMMAWZqmXKbE9e-4" parent="dk6E0IyMMAWZqmXKbE9e-3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Models: auth, transaction, budget, savings, calendar, account, currency, dashboard, recurring&lt;/font&gt;" vertex="1">
           <mxGeometry height="60" width="160" x="10" y="39" as="geometry" />
         </mxCell>
-        <mxCell id="dk6E0IyMMAWZqmXKbE9e-5" parent="dk6E0IyMMAWZqmXKbE9e-3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="helpers.php, CSRF, escaping, validation" vertex="1">
+        <mxCell id="dk6E0IyMMAWZqmXKbE9e-5" parent="dk6E0IyMMAWZqmXKbE9e-3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="helpers.php, CSRF, escaping, validation" vertex="1">
           <mxGeometry height="60" width="160" x="180" y="39" as="geometry" />
         </mxCell>
-        <mxCell id="dk6E0IyMMAWZqmXKbE9e-6" parent="dk6E0IyMMAWZqmXKbE9e-3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="&lt;div&gt;Core/Auth.php&lt;/div&gt;&lt;div&gt;session handling&lt;/div&gt;" vertex="1">
+        <mxCell id="dk6E0IyMMAWZqmXKbE9e-6" parent="dk6E0IyMMAWZqmXKbE9e-3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="&lt;div&gt;Core/Auth.php&lt;/div&gt;&lt;div&gt;session handling&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="160" x="380" y="39" as="geometry" />
         </mxCell>
-        <mxCell id="dk6E0IyMMAWZqmXKbE9e-7" parent="dk6E0IyMMAWZqmXKbE9e-3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="app/Models Dashboard and RecurringExpense" vertex="1">
+        <mxCell id="dk6E0IyMMAWZqmXKbE9e-7" parent="dk6E0IyMMAWZqmXKbE9e-3" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="app/Models Dashboard and RecurringExpense" vertex="1">
           <mxGeometry height="60" width="160" x="550" y="39" as="geometry" />
         </mxCell>
-        <mxCell id="5PUCikZl7RRWnTLKZEaX-1" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=30;align=left;" value="&amp;nbsp; &amp;nbsp;Data Access Layer (controllers/, config/)" vertex="1">
+        <mxCell id="5PUCikZl7RRWnTLKZEaX-1" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=30;align=left;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&amp;nbsp; &amp;nbsp;Data Access Layer (controllers/, config/)" vertex="1">
           <mxGeometry height="110" width="720" x="480" y="440" as="geometry" />
         </mxCell>
-        <mxCell id="5PUCikZl7RRWnTLKZEaX-2" parent="5PUCikZl7RRWnTLKZEaX-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="&lt;div&gt;config/Database.php&lt;/div&gt;&lt;div&gt;PDO Connection&lt;/div&gt;" vertex="1">
+        <mxCell id="5PUCikZl7RRWnTLKZEaX-2" parent="5PUCikZl7RRWnTLKZEaX-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;div&gt;config/Database.php&lt;/div&gt;&lt;div&gt;PDO Connection&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="330" x="10" y="39" as="geometry" />
         </mxCell>
-        <mxCell id="5PUCikZl7RRWnTLKZEaX-5" parent="5PUCikZl7RRWnTLKZEaX-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="Nine Controllers extend Database:&lt;br&gt;&lt;div&gt;Auth, Transaction, Budgets, Savings, Calendar,&lt;/div&gt;&lt;div&gt;Account, Currency, Dashboard, RecurringExpense&lt;/div&gt;" vertex="1">
+        <mxCell id="5PUCikZl7RRWnTLKZEaX-5" parent="5PUCikZl7RRWnTLKZEaX-1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="Nine Controllers extend Database:&lt;br&gt;&lt;div&gt;Auth, Transaction, Budgets, Savings, Calendar,&lt;/div&gt;&lt;div&gt;Account, Currency, Dashboard, RecurringExpense&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="330" x="380" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="w_cqsyiqMcgzz1UDjFv--1" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;startSize=30;align=left;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="&amp;nbsp; &amp;nbsp;Data Access Layer (controllers/, config/)" vertex="1">
+          <mxGeometry height="110" width="720" x="480" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="w_cqsyiqMcgzz1UDjFv--2" parent="w_cqsyiqMcgzz1UDjFv--1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="&lt;div&gt;PostgreSQL 18&lt;/div&gt;&lt;div&gt;&#39;monitrack&#39; database&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="330" x="10" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="w_cqsyiqMcgzz1UDjFv--3" parent="w_cqsyiqMcgzz1UDjFv--1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="Frankfurter&lt;br&gt;Exchange-rate API (HTTPS)" vertex="1">
+          <mxGeometry height="60" width="330" x="380" y="39" as="geometry" />
+        </mxCell>
+        <mxCell id="w_cqsyiqMcgzz1UDjFv--4" edge="1" parent="1" source="Dk2qEPaqJT89kMj1A1fj-5" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dk6E0IyMMAWZqmXKbE9e-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="780" y="410" as="sourcePoint" />
+            <mxPoint x="830" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w_cqsyiqMcgzz1UDjFv--5" edge="1" parent="1" source="dk6E0IyMMAWZqmXKbE9e-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="5PUCikZl7RRWnTLKZEaX-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="850" y="280" as="sourcePoint" />
+            <mxPoint x="850" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w_cqsyiqMcgzz1UDjFv--6" edge="1" parent="1" source="5PUCikZl7RRWnTLKZEaX-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="w_cqsyiqMcgzz1UDjFv--1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="850" y="420" as="sourcePoint" />
+            <mxPoint x="850" y="450" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
