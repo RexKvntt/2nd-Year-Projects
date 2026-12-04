@@ -4,22 +4,22 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="kwqDfy69bYB33fMHylKp-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="1. Planning" vertex="1">
+        <mxCell id="kwqDfy69bYB33fMHylKp-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="1. Planning" vertex="1">
           <mxGeometry height="60" width="120" x="160" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="kwqDfy69bYB33fMHylKp-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="2. Design" vertex="1">
+        <mxCell id="kwqDfy69bYB33fMHylKp-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="2. Design" vertex="1">
           <mxGeometry height="60" width="120" x="300" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="kwqDfy69bYB33fMHylKp-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="3. Development" vertex="1">
+        <mxCell id="kwqDfy69bYB33fMHylKp-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="3. Development" vertex="1">
           <mxGeometry height="60" width="120" x="440" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="kwqDfy69bYB33fMHylKp-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="4. Testing" vertex="1">
+        <mxCell id="kwqDfy69bYB33fMHylKp-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#FAFA28;" value="4. Testing" vertex="1">
           <mxGeometry height="60" width="120" x="580" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="kwqDfy69bYB33fMHylKp-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="5. Deployment" vertex="1">
+        <mxCell id="kwqDfy69bYB33fMHylKp-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="5. Deployment" vertex="1">
           <mxGeometry height="60" width="120" x="720" y="160" as="geometry" />
         </mxCell>
-        <mxCell id="kwqDfy69bYB33fMHylKp-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;" value="6. Review" vertex="1">
+        <mxCell id="kwqDfy69bYB33fMHylKp-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#6a00ff;fontColor=#ffffff;strokeColor=#3700CC;" value="6. Review" vertex="1">
           <mxGeometry height="60" width="120" x="860" y="160" as="geometry" />
         </mxCell>
         <mxCell id="kwqDfy69bYB33fMHylKp-9" edge="1" parent="1" source="kwqDfy69bYB33fMHylKp-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="kwqDfy69bYB33fMHylKp-2" value="">
